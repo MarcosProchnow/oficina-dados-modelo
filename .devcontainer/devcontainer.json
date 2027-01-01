@@ -1,0 +1,10 @@
+{
+  "name": "Data Science com Python",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14",
+  "postCreateCommand": "python -m pip install -r .devcontainer/requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}
