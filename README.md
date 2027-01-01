@@ -19,3 +19,7 @@ Ao terminar de estudar, abra [github.com/codespaces](https://github.com/codespac
 Os outros arquivos você cria durante as aulas. O código de cada aula está em [curso-data-science](https://github.com/MarcosProchnow/curso-data-science).
 
 Nunca coloque aqui senhas nem dados de pessoas. Os dados do curso são inventados.
+
+## Licença
+
+[MIT](LICENSE): você pode usar, copiar e mudar os arquivos, também em trabalhos pagos. Basta manter o aviso de autoria.
